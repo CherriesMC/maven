@@ -26,11 +26,11 @@
         {
           "name": "leavesweight-core-2.0.0-cherries.1-sources.jar",
           "url": "leavesweight-core-2.0.0-cherries.1-sources.jar",
-          "size": 178897,
-          "sha512": "72750b996f109657e9e4d760adf2f6a30bcc9fb0e5edaa4f2fad84e253ad118130cba4beba331c79de519c4a880b12ff29a5b1e39291b685d6d29335d2ec8fe5",
-          "sha256": "b1f852019eb8a3b70e41dd95dc5b94ab0383581d840e57dab6343b3ed946f411",
-          "sha1": "036d310688b77f9c787963ae3485169be144337f",
-          "md5": "3155fa7b88b02469e3d113b218ec4d05"
+          "size": 177656,
+          "sha512": "27017af1166513f8d60e6e1b2ae8b37972efa0fcdd9b5d5f224af8bb875311e9e19e7383cdea5f6c38e2b977bb6e4e101bfec302314feb06d706cdd62c2c0d25",
+          "sha256": "7887f159ce4dd99b99ba91a98757c9b605a344f4fefefb2a5f43d37b00773234",
+          "sha1": "ad679dafd29629decd5b8134ca4c278035d35f54",
+          "md5": "4fc57c7e527ca94f43e55ac8820e58c1"
         }
       ]
     },
@@ -48,11 +48,11 @@
         {
           "name": "leavesweight-core-2.0.0-cherries.1.jar",
           "url": "leavesweight-core-2.0.0-cherries.1.jar",
-          "size": 12136463,
-          "sha512": "e186e24af626837737a264996c0631dd44898d6c4a3a87112d86e94027c9c1cc59905d74c8f3abe48a699ee0e104fd9c3cef10c5485d115dd93207d2e506e3f8",
-          "sha256": "29a089747e4fbaaa96834a1c7419d8098929705bf0c89830aecfd5be2413ea97",
-          "sha1": "bfaaa936bf1a6c121ad6c2dedd8a6aa453a62a3f",
-          "md5": "568ef4db6d12e367cdef0df4e138287c"
+          "size": 12136462,
+          "sha512": "ff1576a788631ef439209f9016af22af7e03aba05dff6062e5c699dc02474177c4d6241a07f653839065fad49aeef8b6195f8be48ac6fb01851f6ab297bb22f2",
+          "sha256": "ee6b31766177551dc0f2817912fcecaa30b21d6bc6fb183a0fd09a79fe801bbc",
+          "sha1": "b7ee9dd8653595719c851ed43d5b2822b64e5b76",
+          "md5": "e1837a46f8153d51d665324127f489b5"
         }
       ]
     },
@@ -69,10 +69,10 @@
           "name": "leavesweight-core-2.0.0-cherries.1-javadoc.jar",
           "url": "leavesweight-core-2.0.0-cherries.1-javadoc.jar",
           "size": 261,
-          "sha512": "d0461190f40c034f9b21db4f3fd8cff6a02a53c9cf24ae34460877702db44e696f81623725af3a973f97416d89132eba5185f0a599a2bb7df7e18f063e85cb45",
-          "sha256": "263bbcff96fb6803b49f0ab240669d95d6f9cd97336c9ef043d64b58c50c114c",
-          "sha1": "b32b9fb6dd08a4bb3d964acf89c5ebad088007a1",
-          "md5": "c3bd54de364a2025707c7186755b141f"
+          "sha512": "fae0168ae176e691644c497be2e0142181dbe688863dde6518bb9fa432f4f9aae25ea89019a35d36ca1b100bc33e1eadcd9084d04356f2172e5713fc5143a9a8",
+          "sha256": "a1b9d0a66fd965584c1a522b0b09745bab17c97aaf7c7ade432d2e1ab44a0352",
+          "sha1": "2100fba6b1e109d369e911ccf7800cf226e91824",
+          "md5": "653731ebd6a773dab6d880ba1f84de30"
         }
       ]
     }
