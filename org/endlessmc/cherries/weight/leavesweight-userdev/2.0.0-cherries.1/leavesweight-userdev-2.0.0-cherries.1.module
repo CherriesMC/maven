@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.endlessmc.cherries.weight",
+    "module": "leavesweight-userdev",
+    "version": "2.0.0-cherries.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12"
+    }
+  },
+  "variants": [
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "leavesweight-userdev-2.0.0-cherries.1-sources.jar",
+          "url": "leavesweight-userdev-2.0.0-cherries.1-sources.jar",
+          "size": 177363,
+          "sha512": "a684ab12ab6698b0226a91a1d1472530147fdd378b0409506850de88b180c9ad6dd272182c7c18f5b33c0b76edc7691a44cbb4f5ca97645ce15ddd0ddf6cfa5a",
+          "sha256": "00e012d94a064569261fb87005e3224aa9abbbdeeda0cf4ce8e2eaad1b346f48",
+          "sha1": "d6a8751d0fd5bf1eba9bd85caf13ec17d6f121df",
+          "md5": "97ab5394ee36c446c4fb5b299f05be02"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.plugin.api-version": "8.12",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "leavesweight-userdev-2.0.0-cherries.1.jar",
+          "url": "leavesweight-userdev-2.0.0-cherries.1.jar",
+          "size": 8658592,
+          "sha512": "b74fe6e4bfd5ac8d9c588c906abeff00be15639b6558b5b141d8b49a7e8d54ad7008496b00fe8a1b6f344210ae80e8d333e943a7c88a802aaa29fd2364a00669",
+          "sha256": "3c73b8face9ddc04d49f0243464fa04d6598618b2c2894f2daae418126dd1f25",
+          "sha1": "a20b1e6f94b240442649eccfa053f15df17730ef",
+          "md5": "6bce33adcf946bc5347e7a09a0b4a77a"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "leavesweight-userdev-2.0.0-cherries.1-javadoc.jar",
+          "url": "leavesweight-userdev-2.0.0-cherries.1-javadoc.jar",
+          "size": 261,
+          "sha512": "e92195813e6f90d462dd18a453e7c541a9b02c706d79940c864918b26327682c6286a887a9201533eb85855e721d4841c01ad99d231588b54e28252b5a910186",
+          "sha256": "f79ca2ae198ec70e9ba86234e4ada1c4b1ae18db4dfe38056f53fc977cd8a8ed",
+          "sha1": "61e75359d9410152c4c13c6665e720635bbd53e5",
+          "md5": "e463aa341771765b966a86ff27b9d231"
+        }
+      ]
+    }
+  ]
+}
