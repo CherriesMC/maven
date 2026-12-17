@@ -28,10 +28,10 @@
           "name": "cherriesclip-3.0.10-cherries.1.jar",
           "url": "cherriesclip-3.0.10-cherries.1.jar",
           "size": 2989627,
-          "sha512": "41047a6134993f6201bf91d218e103a69b74b7beace03a2ac154f95b193d6538fcffbebd22cd7c61f12f8850c1b4e4fd9686de954e7677bef52a2a2afc19225e",
-          "sha256": "db9153322859f8c991d408829f0c57ac51bcd0ce92f30ddf4da9f52cb30bdb69",
-          "sha1": "1a31eef71bb98905346eecb1f495563df94c4d82",
-          "md5": "33487ba70ce8f971e631b2169437fe39"
+          "sha512": "47318ea538bcfd907cb336eccae84a59006488c1e6b3db654bbf8f0325a7060a75c6dd32aab0a9fe15682374f6d5b60f06215eff273493d3f20c337319d7a658",
+          "sha256": "06f13861b8863178138b40c3b6e78d56d58207c448becfb02c64ca3b9f270ef6",
+          "sha1": "34d387d5afe6d36b645e682d8513af57741af0e2",
+          "md5": "e320bf9e39b23b929e72db64cb0139c4"
         }
       ]
     },
@@ -49,10 +49,10 @@
           "name": "cherriesclip-3.0.10-cherries.1.jar",
           "url": "cherriesclip-3.0.10-cherries.1.jar",
           "size": 2989627,
-          "sha512": "41047a6134993f6201bf91d218e103a69b74b7beace03a2ac154f95b193d6538fcffbebd22cd7c61f12f8850c1b4e4fd9686de954e7677bef52a2a2afc19225e",
-          "sha256": "db9153322859f8c991d408829f0c57ac51bcd0ce92f30ddf4da9f52cb30bdb69",
-          "sha1": "1a31eef71bb98905346eecb1f495563df94c4d82",
-          "md5": "33487ba70ce8f971e631b2169437fe39"
+          "sha512": "47318ea538bcfd907cb336eccae84a59006488c1e6b3db654bbf8f0325a7060a75c6dd32aab0a9fe15682374f6d5b60f06215eff273493d3f20c337319d7a658",
+          "sha256": "06f13861b8863178138b40c3b6e78d56d58207c448becfb02c64ca3b9f270ef6",
+          "sha1": "34d387d5afe6d36b645e682d8513af57741af0e2",
+          "md5": "e320bf9e39b23b929e72db64cb0139c4"
         }
       ]
     }
