@@ -27,10 +27,10 @@
           "name": "leavesweight-core-2.0.0-cherries.1-sources.jar",
           "url": "leavesweight-core-2.0.0-cherries.1-sources.jar",
           "size": 177656,
-          "sha512": "53d2603e9d77f6ba7cddffdf1f520a14021cead3faaacf7060357a44de332a98569ae51eb95cf62f0f180bad30ffdc17b521f3ca9899e586d5929b81a9a4261f",
-          "sha256": "74247555e8c57ef8bdfdab3b186563a22cc9df1f209e0979fd9da9f87847593c",
-          "sha1": "c056991d966db7f8f4d23f33e5d3aab43cbf928c",
-          "md5": "24a268c2c221acf1003771aa3a723501"
+          "sha512": "a27c2a481ca176867c759e5a26e218d47100608271ef5baa63e23ab945fb4874a7a5f72ffb401156f5204c5be57a0fea52e458dd1282e01a1ee3c443eb7e4450",
+          "sha256": "17b56d8977cd14864a8e49106a4ffdc20a1abc0b713ba4d8b699f32dbe809b79",
+          "sha1": "aab67710eb1ab1dff9d0d0b7472ad4f33e5cefbc",
+          "md5": "04e62407f16c8f59a1b17f19fc68abbb"
         }
       ]
     },
@@ -49,10 +49,10 @@
           "name": "leavesweight-core-2.0.0-cherries.1.jar",
           "url": "leavesweight-core-2.0.0-cherries.1.jar",
           "size": 12136462,
-          "sha512": "8943d7b6e32fe3dcb7bc649a35b54bb0abed6b74bc56732126bc91c78d3ec93f1e1e2c58570a918ede2b23a4d5c88c6b3e0c0532b76e55274b78f046572e5d5c",
-          "sha256": "5932ed305c14bdf00661652dde4c19779d46926a139e574ae39c94d7e3ec5686",
-          "sha1": "52dfd8f58811cf101c66717d308834865ec3254f",
-          "md5": "d5f2f1f7a935c40d4b142fccb2ec207b"
+          "sha512": "dd3c8b18bb9a0a807c898f1770968b8328d0cf86645c1f567918332626e589ecb34ae659eebd9eaee618dfc0f71319ad65750bb0f54bdac440d5ef5d7b1af029",
+          "sha256": "f94013725be4c8b72c8344abdffdd4e69cdf7841641b264f38bc418301e05001",
+          "sha1": "c7bf78fea3910f72d761593fc402a8444fd923ed",
+          "md5": "2ef6a738a0e4e25fcaab24fca6cea665"
         }
       ]
     },
@@ -69,10 +69,10 @@
           "name": "leavesweight-core-2.0.0-cherries.1-javadoc.jar",
           "url": "leavesweight-core-2.0.0-cherries.1-javadoc.jar",
           "size": 261,
-          "sha512": "74f46b06c78a7eddc584499fe96a6dd0f2b5ff0c08be5c4571488e3bb01d9d041250329381b91d7594f15d379e088a078e14069b5a578e66d66c5714f243b888",
-          "sha256": "5146ffb20a61118175985106079f2c4365d76fac4c06677c47242174db22dd19",
-          "sha1": "de9921ea025174c6a1bc751e2691410b3a1e65cf",
-          "md5": "98f63f6bae2e896773ee3eb547260ef0"
+          "sha512": "8cb2591dfb7bd6563f78337fb5c08983145ac115874828de5301b98880a9914178c87e0b6a183a9aeda1dc9e7bdaae174f845417cd35e4e26eb991040963f30f",
+          "sha256": "519e1eccbd6957b705ccb9b90e182cd66fff402e052a9fb19986b59142d899bb",
+          "sha1": "942fbef35288ddda35b26622bc2e8687b43a3702",
+          "md5": "bc254121dff127b68577efa88d4da746"
         }
       ]
     }
